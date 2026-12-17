@@ -48,20 +48,9 @@ I'm also interested in fairness, transparency and privacy-preserving methods in 
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vedant1701&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vedant1701&layout=compact&theme=tokyonight&hide_border=true)
-
-## 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Vedant1701&theme=tokyonight&hide_border=true)
 
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Vedant1701-181717?style=for-the-badge&logo=github)](https://github.com/Vedant1701)
 
----
-
-*Learn continuously. Build meaningful solutions. Keep improving.*
-
-![Profile Views](https://komarev.com/ghpvc/?username=Vedant1701&color=blue&style=flat-square)
