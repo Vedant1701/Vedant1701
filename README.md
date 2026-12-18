@@ -2,7 +2,7 @@
 
 ### Computer Science Engineering Student | Full-Stack Developer | AI/ML Enthusiast
 
-I am a Computer Science Engineering student who enjoys turning ideas into practical software products. I build full-stack applications, explore artificial intelligence and machine learning, and create tools that solve real-world problems.
+I am a Computer Science Engineering student who enjoys turning ideas into practical software products. I build full-stack applications, explore artificial intelligence and machine learning, and have published research across AI, IoT security and blockchain-based voting systems.
 
 ## 🚀 About Me
 
@@ -10,7 +10,7 @@ I am a Computer Science Engineering student who enjoys turning ideas into practi
 - 💻 Completed a Diploma in Computer Technology.
 - 🌱 Strengthening my skills in data structures, algorithms and full-stack development.
 - 🤖 Exploring AI/ML, generative AI and privacy-aware software systems.
-- 📚 Interested in research, software engineering and innovative technology.
+- 📚 Published research in AI, IoT security, blockchain and electrical fault detection.
 - 🎯 Preparing for a career building reliable, user-focused software.
 
 ## 🛠️ Languages and Technologies
@@ -39,14 +39,14 @@ I am a Computer Science Engineering student who enjoys turning ideas into practi
 | [Ember Cinema](https://github.com/Vedant1701/ember-cinema) | A Netflix-inspired streaming interface built with TypeScript. |
 | [Job Portal](https://github.com/Vedant1701/JobPortal) | A React Native mobile application for job seekers and employers. |
 
-## 📄 Research
+## 📄 Research Publications
 
-**Multi-Modal Learning Smarter AI**  
-*International Journal of Engineering Development and Research*, Vol. 13, Issue 4, October 2025 · IJEDR2504042
+- **Multi-Modal Learning: Smarter AI** — *International Journal of Engineering Development and Research* · IJEDR2504042
+- **IoT Based Safe Home** — *International Journal of Engineering Development and Research* · IJEDR2504152
+- **Blockballot: Secure Voting through Blockchain and Smart Cards** — *International Journal of All Research Education and Scientific Methods*
+- **Fuzzy Logic-Based Differential Relay Algorithm for Enhanced Fault Detection and Inrush Current Discrimination in Power Transformers** — *International Journal of Research Publication and Reviews*
 
-I co-authored a review of eight studies on how deep learning systems combine images, audio and text.
-
-I am interested in fairness, transparency and privacy-preserving approaches to generative AI systems in healthcare.
+My research includes a review of eight studies on how deep learning systems combine images, audio and text. I am also interested in fairness, transparency and privacy-preserving approaches to generative AI systems in healthcare.
 
 ## 📊 GitHub Statistics
 
@@ -61,3 +61,4 @@ I am interested in fairness, transparency and privacy-preserving approaches to g
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Vedant1701-181717?style=for-the-badge&logo=github)](https://github.com/Vedant1701)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vedant_Mawale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedant1701)
