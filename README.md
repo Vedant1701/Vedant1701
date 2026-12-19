@@ -2,6 +2,8 @@
 
 ### Computer Science Engineering Student | Full-Stack Developer | AI/ML Enthusiast
 
+_Last updated: December 19, 2026_
+
 I am a Computer Science Engineering student who enjoys turning ideas into practical software products. I build full-stack applications, explore artificial intelligence and machine learning, and have published research across AI, IoT security and blockchain-based voting systems.
 
 ## 🚀 About Me
