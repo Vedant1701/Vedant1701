@@ -2,7 +2,7 @@
 
 ### Computer Science Engineering Student | Full-Stack Developer | AI/ML Enthusiast
 
-_Last updated: December 19, 2026_
+_Last updated: December 23, 2026_
 
 I am a Computer Science Engineering student who enjoys turning ideas into practical software products. I build full-stack applications, explore artificial intelligence and machine learning, and have published research across AI, IoT security and blockchain-based voting systems.
 
@@ -34,11 +34,11 @@ I am a Computer Science Engineering student who enjoys turning ideas into practi
 
 | Project | Description |
 |---|---|
-| [UniCircle](https://github.com/Vedant1701/UniCircle) | A student community platform with university email and PRN verification, campus events, QR tickets, notes and consent-based messaging. |
-| [Sudoku Grove](https://github.com/Vedant1701/sudoku-grove) | A Python Sudoku game for desktop, terminal and browser with shareable puzzles and multiplayer solving times. |
-| [College Compass](https://github.com/Vedant1701/college-compass) | A JavaScript platform that helps students identify the best educational path. |
-| [BLIS](https://github.com/Vedant1701/BLIS) | An AI-powered legal assistant that simplifies access to legal information. |
-| [Ember Cinema](https://github.com/Vedant1701/ember-cinema) | A Netflix-inspired streaming interface built with TypeScript. |
+| [UniCircle](https://github.com/Vedant1701/UniCircle) | A student community platform with university email and PRN verification, subject notes, campus events, QR tickets and consent-based messaging. |
+| [Sudoku Grove](https://github.com/Vedant1701/sudoku-grove) | A Python Sudoku game for desktop, terminal and browser, with shareable puzzles and multiplayer solving times. |
+| [College Compass](https://github.com/Vedant1701/college-compass) | A student-focused platform that helps users identify the best educational path. |
+| [BLIS](https://github.com/Vedant1701/BLIS) | An AI-powered legal assistant that helps users simplify and understand legal information. |
+| [Ember Cinema](https://github.com/Vedant1701/ember-cinema) | A responsive Netflix-inspired streaming interface. |
 | [Job Portal](https://github.com/Vedant1701/JobPortal) | A React Native mobile application for job seekers and employers. |
 
 ## 📄 Research Publications
